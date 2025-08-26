@@ -1,0 +1,1 @@
+pg_dump "postgresql://LMS_owner:npg_OasHG@ep-spring-mountain-a5as6c5f-pooler.us-east-2.aws.neon.tech/LMS?sslmode=require&channel_binding=require" > neon_backup.sql
